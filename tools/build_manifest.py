@@ -110,7 +110,8 @@ def main() -> None:
             "release archives and model benchmark results",
         ],
     }
-    (ROOT / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    with (ROOT / "manifest.json").open("w", encoding="utf-8", newline="\r\n") as handle:
+        handle.write(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
     print(f"wrote manifest.json: {len(skills)} skills, {len(files)} files")
 
 

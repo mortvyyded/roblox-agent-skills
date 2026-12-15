@@ -814,8 +814,8 @@
     },
     {
       "path": "tools/build_manifest.py",
-      "bytes": 4679,
-      "sha256": "dd479f55c7504566ed14e1c314080abfc476a75acd19cca3461387c81dbfc13a"
+      "bytes": 4731,
+      "sha256": "edccf8333fe495e8b3559c44c0d22dacddd46655803e40b66d4efc2114513621"
     },
     {
       "path": "tools/test_validator.py",
