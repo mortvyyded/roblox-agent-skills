@@ -398,31 +398,6 @@
       "sha256": "04227f1f697d4bd941fb27944c1888ee4b5f3109236717a313bea99ea78bc9f9"
     },
     {
-      "path": "docs/activation-map.md",
-      "bytes": 4931,
-      "sha256": "5ad252c1c40f911bc7c463ff8a8fd51e1976cbda9e794ae3c1254a0ad743e5b3"
-    },
-    {
-      "path": "docs/compatibility.md",
-      "bytes": 5417,
-      "sha256": "7b047ac97875f0963f81bdd56684e318c158f96dfdfef2d5ed8cadbeeecdd62d"
-    },
-    {
-      "path": "docs/license-gate.md",
-      "bytes": 4690,
-      "sha256": "b22c1a576b5eb8c844b7f2e4e1c9fe89711568b9e6907cf30d3e7da7b7c66c8c"
-    },
-    {
-      "path": "docs/publication.md",
-      "bytes": 1421,
-      "sha256": "5148374403b318a54b46c98c74f73dae482c45b1ad3c05a575c0275ada211d14"
-    },
-    {
-      "path": "docs/verification-report.md",
-      "bytes": 8214,
-      "sha256": "45f51136f543f15f5c46dac91e3f8659417a743ef816cabf9dd76656099ef5c1"
-    },
-    {
       "path": "LICENSE",
       "bytes": 35823,
       "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
@@ -463,6 +438,36 @@
       "sha256": "a070ee01c3be0fcb41c4c2120f6c1acdf51ae358e39acdf17a62267d1c593613"
     },
     {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 5694,
+      "sha256": "e306194752e793753932bd2f6f8b542b906079d74883b77502db9b841b6c6d74"
+    },
+    {
+      "path": "docs/activation-map.md",
+      "bytes": 4931,
+      "sha256": "5ad252c1c40f911bc7c463ff8a8fd51e1976cbda9e794ae3c1254a0ad743e5b3"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "bytes": 5417,
+      "sha256": "7b047ac97875f0963f81bdd56684e318c158f96dfdfef2d5ed8cadbeeecdd62d"
+    },
+    {
+      "path": "docs/license-gate.md",
+      "bytes": 4690,
+      "sha256": "b22c1a576b5eb8c844b7f2e4e1c9fe89711568b9e6907cf30d3e7da7b7c66c8c"
+    },
+    {
+      "path": "docs/publication.md",
+      "bytes": 1421,
+      "sha256": "5148374403b318a54b46c98c74f73dae482c45b1ad3c05a575c0275ada211d14"
+    },
+    {
+      "path": "docs/verification-report.md",
+      "bytes": 8214,
+      "sha256": "45f51136f543f15f5c46dac91e3f8659417a743ef816cabf9dd76656099ef5c1"
+    },
+    {
       "path": "skills/roblox-animation/LICENSE",
       "bytes": 35823,
       "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
@@ -473,14 +478,14 @@
       "sha256": "fbac5af5c6999974ed1530f8ae91f92b5b910688531bee05b42040a193f810d2"
     },
     {
-      "path": "skills/roblox-animation/references/animation-lifecycle.md",
-      "bytes": 2033,
-      "sha256": "a88027d036ad85f40f48ff3f6062c92895a65a286f27a942d531bd841ebafa9c"
-    },
-    {
       "path": "skills/roblox-animation/SKILL.md",
       "bytes": 6085,
       "sha256": "fa54f569c6d3fd372f9671920f4d1ab5a4c14a7feb7c51b7a5ba122d7a23da75"
+    },
+    {
+      "path": "skills/roblox-animation/references/animation-lifecycle.md",
+      "bytes": 2033,
+      "sha256": "a88027d036ad85f40f48ff3f6062c92895a65a286f27a942d531bd841ebafa9c"
     },
     {
       "path": "skills/roblox-audio/LICENSE",
@@ -698,14 +703,14 @@
       "sha256": "b246b906744b66fafe1167f88d41a1aa8822111ed7241e84f4b2561a9d4615ec"
     },
     {
-      "path": "skills/roblox-studio-workflow/references/place-and-source.md",
-      "bytes": 2727,
-      "sha256": "260eafd7c151a90bc5813c58285bdc404f117cb31f617084ed0c5e03894f9b9d"
-    },
-    {
       "path": "skills/roblox-studio-workflow/SKILL.md",
       "bytes": 4985,
       "sha256": "a085e063fdf3fad5843792957945e4f18a6e4d5e4bb49b285c3b13f0bf784856"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/references/place-and-source.md",
+      "bytes": 2727,
+      "sha256": "260eafd7c151a90bc5813c58285bdc404f117cb31f617084ed0c5e03894f9b9d"
     },
     {
       "path": "skills/roblox-ui-input/LICENSE",
@@ -758,14 +763,14 @@
       "sha256": "2486c1d1422e07aca0306c8e586f5ac0b4df39dae5445cf89e30b8c8067bdb48"
     },
     {
-      "path": "skills/roblox-verification/references/evidence-and-reporting.md",
-      "bytes": 6148,
-      "sha256": "67d050b001b4782f3bf76c641a22bc252e619ea28ba81d9a75b4ce1af3205bcc"
-    },
-    {
       "path": "skills/roblox-verification/SKILL.md",
       "bytes": 5383,
       "sha256": "d60cc84f585948302f007a3aba1757ba9fb1493e6853bdafa1d82eb7d73af0cc"
+    },
+    {
+      "path": "skills/roblox-verification/references/evidence-and-reporting.md",
+      "bytes": 6148,
+      "sha256": "67d050b001b4782f3bf76c641a22bc252e619ea28ba81d9a75b4ce1af3205bcc"
     },
     {
       "path": "skills/roblox-vfx/LICENSE",
@@ -793,19 +798,14 @@
       "sha256": "fb3583c97f99987ab7a512104ae0d16aa64e222fd33d159ff934e8940d81dc37"
     },
     {
-      "path": "skills/roblox-world-design/references/blockout-review.md",
-      "bytes": 1359,
-      "sha256": "f3ebc5e0ce48173c82a9cf674cebc85c246a9331c642207a7c0e02fb53735239"
-    },
-    {
       "path": "skills/roblox-world-design/SKILL.md",
       "bytes": 4689,
       "sha256": "e4f93d006bdaa9dd3e05c8d3ce10e8370e7815159c250e4fecc096104b839a16"
     },
     {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 5694,
-      "sha256": "e306194752e793753932bd2f6f8b542b906079d74883b77502db9b841b6c6d74"
+      "path": "skills/roblox-world-design/references/blockout-review.md",
+      "bytes": 1359,
+      "sha256": "f3ebc5e0ce48173c82a9cf674cebc85c246a9331c642207a7c0e02fb53735239"
     },
     {
       "path": "tools/activation-scenarios.json",
@@ -814,8 +814,8 @@
     },
     {
       "path": "tools/build_manifest.py",
-      "bytes": 4731,
-      "sha256": "edccf8333fe495e8b3559c44c0d22dacddd46655803e40b66d4efc2114513621"
+      "bytes": 4777,
+      "sha256": "5dd5feec8327482dd02600026ea0fc87cbc22b14a4d88120699ffe4c95f60256"
     },
     {
       "path": "tools/test_validator.py",

@@ -37,7 +37,7 @@ def public_files() -> list[Path]:
             if ".git" in rel.parts or "__pycache__" in rel.parts or not p.is_file():
                 continue
             files.append(p)
-    return sorted(files)
+    return sorted(files, key=lambda p: p.relative_to(ROOT).as_posix())
 
 
 def sha256(path: Path) -> str:
