@@ -1,0 +1,50 @@
+{
+  "method": "Static keyword-overlap check against each skill's frontmatter description. No model is invoked. A pass shows that the designed trigger vocabulary separates these cases under this simple scorer; it is not a model activation benchmark.",
+  "scoring": {
+    "tokenization": "lowercase ASCII alphanumeric words of length >= 3",
+    "stopwords": "the and for with that this from into over under after before when where which what who why how not are was were will would should could can may might must have has had had been being is it its as at by on in of to or if then than so such no nor too very just also more most only own same some any each few other their them they we you your our out up down off again further once here there all both"
+  },
+  "scenarios": [
+    {"id": "pos-verification", "type": "positive", "prompt": "The test report says fixed but there is no console log or readable frame evidence; help classify the result and clean up the test session.", "expected": "roblox-verification"},
+    {"id": "pos-studio-workflow", "type": "positive", "prompt": "The Rojo project files and the Studio place disagree; find the source of truth, avoid saving over the live place and report what was proven.", "expected": "roblox-studio-workflow"},
+    {"id": "pos-luau-architecture", "type": "positive", "prompt": "Review the server-client module boundaries, remote contracts, validation, boot order and save migrations in Luau.", "expected": "roblox-luau-architecture"},
+    {"id": "pos-datastore-trust", "type": "positive", "prompt": "A developer product receipt was granted twice after rejoin; check DataStore deduplication, retries and the ProcessReceipt decision.", "expected": "roblox-datastore-trust"},
+    {"id": "pos-ui-input", "type": "positive", "prompt": "The HUD menu overlaps on a phone, gamepad focus is lost, touch targets are too small and accessible text is clipped; fix layout, safe areas and reduced motion.", "expected": "roblox-ui-input"},
+    {"id": "pos-performance", "type": "positive", "prompt": "Frame time p95 spikes after adding NPCs; profile the scripting and GPU bottleneck against a budget, then re-measure before and after.", "expected": "roblox-performance"},
+    {"id": "pos-game-feel", "type": "positive", "prompt": "The attack feels laggy and flat; tune input buffering, hitstop, camera shake and easing, then define an acceptance test.", "expected": "roblox-game-feel"},
+    {"id": "pos-world-design", "type": "positive", "prompt": "Blockout a zone with landmarks, routes, cover, sightlines and collision scale, and test traversal with fog enabled.", "expected": "roblox-world-design"},
+    {"id": "pos-vfx", "type": "positive", "prompt": "The impact ParticleEmitter burst stays on screen and hurts frame rate; fix telegraph timing, Emit burst cleanup and the mobile particle budget.", "expected": "roblox-vfx"},
+    {"id": "pos-audio", "type": "positive", "prompt": "Music does not duck under reward sounds and the mix clips; check SoundGroup buses, 2D versus 3D spatial audio and preload.", "expected": "roblox-audio"},
+    {"id": "pos-animation", "type": "positive", "prompt": "A pose sticks after an interrupted AnimationTrack; fix Animator priority, blending, markers and IK teardown.", "expected": "roblox-animation"},
+    {"id": "pos-cutscenes", "type": "positive", "prompt": "The reveal camera stays Scriptable and input is frozen after skipping the cutscene; fix timeline cleanup and camera restoration.", "expected": "roblox-cutscenes"},
+    {"id": "pos-npc-ai", "type": "positive", "prompt": "The NPC gets stuck on pathfinding waypoints, never forgets an unseen target and attacks without a telegraph; fix the state machine and target validation.", "expected": "roblox-npc-ai"},
+    {"id": "pos-movement", "type": "positive", "prompt": "Jump is dropped after landing and dash direction ignores the camera; tune coyote time, jump buffering and landing recovery.", "expected": "roblox-movement"},
+    {"id": "pos-economy", "type": "positive", "prompt": "Players get rich too fast and a first-time reward repeats; audit sources, sinks, prices, progression pacing and telemetry.", "expected": "roblox-economy"},
+    {"id": "pos-reference-analysis", "type": "positive", "prompt": "Study a Roblox game reference without copying assets or level layouts; separate observation from inference and propose original options.", "expected": "roblox-reference-analysis"},
+
+    {"id": "neg-unity", "type": "negative-ood", "prompt": "Write a Unity C# inventory save system with ScriptableObject events.", "expected": null},
+    {"id": "neg-flask", "type": "negative-ood", "prompt": "Fix a Python Flask pagination bug in the REST API.", "expected": null},
+    {"id": "neg-blender", "type": "negative-ood", "prompt": "Create a Blender shader for a frosted glass material.", "expected": null},
+    {"id": "neg-postgres", "type": "negative-ood", "prompt": "Write a postgres billing table schema with foreign keys.", "expected": null},
+    {"id": "neg-vscode", "type": "negative-ood", "prompt": "Install a VS Code extension for Rust formatting.", "expected": null},
+    {"id": "neg-tcp", "type": "negative-ood", "prompt": "Explain how TCP congestion control works.", "expected": null},
+    {"id": "neg-nginx", "type": "negative-ood", "prompt": "Configure an Nginx reverse proxy with TLS certificates.", "expected": null},
+    {"id": "neg-bread", "type": "negative-ood", "prompt": "Bake sourdough bread with a rye starter.", "expected": null},
+
+    {"id": "route-vfx-not-audio", "type": "routing", "prompt": "Muzzle flash ParticleEmitter burst is too bright, stays stuck and has no cleanup; fix the emitter lifecycle.", "expected": "roblox-vfx", "not_expected": "roblox-audio"},
+    {"id": "route-audio-not-ui", "type": "routing", "prompt": "The button click sound clips and the music bus does not duck under it.", "expected": "roblox-audio", "not_expected": "roblox-ui-input"},
+    {"id": "route-cutscene-not-animation", "type": "routing", "prompt": "The reveal camera timeline locks input and must restore player control after skip.", "expected": "roblox-cutscenes", "not_expected": "roblox-animation"},
+    {"id": "route-economy-not-datastore", "type": "routing", "prompt": "The reward payout repeats and prices are too high; audit currency sources and sinks.", "expected": "roblox-economy", "not_expected": "roblox-datastore-trust"},
+    {"id": "route-movement-not-feel", "type": "routing", "prompt": "Jump buffer and coyote time for dash movement feel inconsistent.", "expected": "roblox-movement", "not_expected": "roblox-game-feel"},
+    {"id": "route-animation-not-vfx", "type": "routing", "prompt": "The Animator track pose sticks after death; fix blending and marker signals.", "expected": "roblox-animation", "not_expected": "roblox-vfx"},
+    {"id": "route-datastore-not-studio", "type": "routing", "prompt": "The DataStore save is lost after rejoin and a purchase receipt is retried twice.", "expected": "roblox-datastore-trust", "not_expected": "roblox-studio-workflow"},
+    {"id": "route-world-not-ui", "type": "routing", "prompt": "The level blockout has poor landmarks, cover and sightlines.", "expected": "roblox-world-design", "not_expected": "roblox-ui-input"},
+    {"id": "route-ui-not-performance", "type": "routing", "prompt": "The HUD button overlaps on a narrow phone and gamepad focus is missing.", "expected": "roblox-ui-input", "not_expected": "roblox-performance"},
+    {"id": "route-performance-not-feel", "type": "routing", "prompt": "p95 frame time regressed on mobile after particle changes; profile the bottleneck.", "expected": "roblox-performance", "not_expected": "roblox-game-feel"},
+    {"id": "route-feel-not-audio", "type": "routing", "prompt": "Hitstop and camera shake make combat feel flat; tune responsiveness.", "expected": "roblox-game-feel", "not_expected": "roblox-audio"},
+    {"id": "route-verification-not-studio", "type": "routing", "prompt": "Classify the test result as blocked because no readable frame or console log exists.", "expected": "roblox-verification", "not_expected": "roblox-studio-workflow"},
+    {"id": "route-studio-not-verification", "type": "routing", "prompt": "Rojo sync files do not match the Studio place; find the source of truth and avoid a live save.", "expected": "roblox-studio-workflow", "not_expected": "roblox-verification"},
+    {"id": "route-reference-not-world", "type": "routing", "prompt": "Analyze reference game mechanics, separate observation from inference, and propose original options without copying assets.", "expected": "roblox-reference-analysis", "not_expected": "roblox-world-design"},
+    {"id": "route-npc-not-architecture", "type": "routing", "prompt": "The NPC pathfinding gets stuck and the state machine never clears an unseen target.", "expected": "roblox-npc-ai", "not_expected": "roblox-luau-architecture"}
+  ]
+}

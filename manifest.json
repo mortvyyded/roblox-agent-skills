@@ -1,0 +1,837 @@
+{
+  "name": "roblox-agent-skills",
+  "version": "1.0.0-rc.3",
+  "status": "publication-candidate",
+  "repository": "https://github.com/mortvyyded/roblox-agent-skills",
+  "created": "2026-12-15",
+  "license": "GPL-3.0-only",
+  "spec": "Agent Skills (SKILL.md with YAML frontmatter)",
+  "counts": {
+    "total": 16,
+    "core": 8,
+    "extension": 8,
+    "mixed_license": 6
+  },
+  "limits": {
+    "description_max_chars": 500,
+    "skill_md_max_lines": 200,
+    "skill_md_max_bytes": 8192
+  },
+  "skills": [
+    {
+      "name": "roblox-verification",
+      "path": "skills/roblox-verification",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when verifying or reporting whether a Roblox change actually works: choose a test mode, gather logs and a readable frame, classify the result as passed, partial, blocked, not tested or unsupported, and clean up the test session. Not for implementing the feature or choosing a specific Roblox API.",
+      "description_chars": 300,
+      "lines": 87,
+      "bytes": 5383,
+      "sha256_skill_md": "d60cc84f585948302f007a3aba1757ba9fb1493e6853bdafa1d82eb7d73af0cc",
+      "references": [
+        "references/evidence-and-reporting.md"
+      ],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-studio-workflow",
+      "path": "skills/roblox-studio-workflow",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when editing an existing Roblox place or a Rojo project: find the source of truth, choose the Studio or file edit path, test in the right mode, keep test and live places separate, and report what changed and what was proven. Not for installing tools or writing feature logic.",
+      "description_chars": 279,
+      "lines": 64,
+      "bytes": 4985,
+      "sha256_skill_md": "a085e063fdf3fad5843792957945e4f18a6e4d5e4bb49b285c3b13f0bf784856",
+      "references": [
+        "references/place-and-source.md"
+      ],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-luau-architecture",
+      "path": "skills/roblox-luau-architecture",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when designing or reviewing Roblox server-client architecture: module boundaries, boot order, remote contracts, validation, ownership, save migrations and teardown. Covers server authority, replicated state, async work and Luau module structure in Roblox experiences.",
+      "description_chars": 271,
+      "lines": 70,
+      "bytes": 5078,
+      "sha256_skill_md": "2e6b0bab9a3e79f552a424f6d070a272094b3a664a828e7502415d0830bcf379",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-datastore-trust",
+      "path": "skills/roblox-datastore-trust",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when changing or auditing Roblox DataStore persistence: player saves, load and save failures, session locks, migrations, developer product receipts, one-time purchase deduplication, trades and server-trust boundaries. Not for economy balance or UI design.",
+      "description_chars": 259,
+      "lines": 62,
+      "bytes": 8190,
+      "sha256_skill_md": "19ece1eea8a94fbbf756c1fc9f57402722869efc5acbf65f81f45fcd8402a875",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-ui-input",
+      "path": "skills/roblox-ui-input",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only",
+        "MIT",
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when building, fixing or auditing Roblox UI and input: HUDs, menus, responsive layouts on phone, gamepad and desktop, focus, touch, mouse and keyboard routing, safe areas, accessibility, reduced motion, contrast and readable text. Not for game feel or VFX.",
+      "description_chars": 260,
+      "lines": 64,
+      "bytes": 6161,
+      "sha256_skill_md": "989c00169433b3684a574efb964edfc871aec3b062106511b3bb960224d86158",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/MIT-roblox-brain.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-performance",
+      "path": "skills/roblox-performance",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only",
+        "MIT",
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when measuring or optimizing Roblox performance: frame time, scripting, GPU, physics, network, memory, load time and profiler evidence; set a budget, profile the bottleneck, change one thing, re-measure and report p50 and p95. Not for correctness or gameplay feel.",
+      "description_chars": 268,
+      "lines": 58,
+      "bytes": 4866,
+      "sha256_skill_md": "542902c8c08d75df96fc1c6f7071731f3ccf55a26c840cb0415741a64fb83ab9",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/MIT-roblox-brain.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-game-feel",
+      "path": "skills/roblox-game-feel",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only",
+        "MIT",
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when judging or improving how a Roblox action feels: responsiveness, input buffering, hitstop, camera shake or offsets, easing, squash and stretch, impact cues, comfort settings and acceptance tests. Use when feedback feels flat, laggy or noisy; not for audio assets, VFX or UI layout.",
+      "description_chars": 289,
+      "lines": 74,
+      "bytes": 5726,
+      "sha256_skill_md": "5c0fc125143a2d41f1ba796e84ecdc855494872f9c4ac0417969a88cb73f9480",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/MIT-roblox-brain.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-world-design",
+      "path": "skills/roblox-world-design",
+      "set": "core",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when planning or reviewing Roblox places and levels: layout, landmarks, routes, cover, sightlines, navigation, scale, collision and readability of lighting, fog and atmosphere. Covers greyboxing, blockouts, zone identity and traversal tests.",
+      "description_chars": 245,
+      "lines": 66,
+      "bytes": 4689,
+      "sha256_skill_md": "e4f93d006bdaa9dd3e05c8d3ce10e8370e7815159c250e4fecc096104b839a16",
+      "references": [
+        "references/blockout-review.md"
+      ],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-vfx",
+      "path": "skills/roblox-vfx",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when creating, fixing or reviewing Roblox visual effects: ParticleEmitter and Emit bursts, beams, trails, highlights, impact effects, telegraphs, weather and ambient motion, effect lifecycle, pooling, cleanup and visual budgets. Not for audio or UI.",
+      "description_chars": 253,
+      "lines": 67,
+      "bytes": 4743,
+      "sha256_skill_md": "3b3bcd6126dbde85a45dc1d10bbb5122fd5983de66f2478dffd2d49c4ef05d3c",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-audio",
+      "path": "skills/roblox-audio",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only",
+        "MIT",
+        "Apache-2.0"
+      ],
+      "mixed": true,
+      "description": "Use when adding, fixing or reviewing Roblox audio: playback, Sound and modern audio objects, spatial sound, music and adaptive layers, buses and ducking, loudness, variation, timing and measuring what players actually hear. Not for visual effects or UI layout.",
+      "description_chars": 260,
+      "lines": 76,
+      "bytes": 6884,
+      "sha256_skill_md": "872143bb3b94159f6b836103936fe232eb938a76c6a77b8aadb0dbb9e56b6973",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+        "LICENSES/MIT-roblox-brain.txt",
+        "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt"
+      ]
+    },
+    {
+      "name": "roblox-animation",
+      "path": "skills/roblox-animation",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when designing or troubleshooting Roblox animation: AnimationTrack playback, Animator state, rig and pose ownership, blending, markers, IK, procedural motion, hit timing, interruption and cleanup. Not for camera cutscenes or character movement code.",
+      "description_chars": 253,
+      "lines": 65,
+      "bytes": 6085,
+      "sha256_skill_md": "fa54f569c6d3fd372f9671920f4d1ab5a4c14a7feb7c51b7a5ba122d7a23da75",
+      "references": [
+        "references/animation-lifecycle.md"
+      ],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-cutscenes",
+      "path": "skills/roblox-cutscenes",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when building or debugging a Roblox cutscene, reveal or camera sequence: declarative timelines, camera ownership, blending, input and HUD control, skip and interrupt paths, respawn cleanup and restoring player control.",
+      "description_chars": 222,
+      "lines": 73,
+      "bytes": 4255,
+      "sha256_skill_md": "2da7029f90a203013000686059f59b70b48f80e9130878b3ba2e48f85b656cf8",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-npc-ai",
+      "path": "skills/roblox-npc-ai",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when designing or debugging Roblox NPC behavior: state machines, pathfinding, target acquisition, line-of-sight, chase, recovery, stuck handling, telegraphs, spawn and despawn, and server-side target validation.",
+      "description_chars": 215,
+      "lines": 72,
+      "bytes": 4611,
+      "sha256_skill_md": "8852a55b83d36bddc857e34b4cd9390b9469ac722f77048177744b60d6ea34e2",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-movement",
+      "path": "skills/roblox-movement",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when changing or verifying Roblox movement: walk, sprint, jump, dash, parkour, camera-relative control, coyote time, input buffering, landing recovery, ground and air transitions, platformer feel and server checks.",
+      "description_chars": 218,
+      "lines": 59,
+      "bytes": 4613,
+      "sha256_skill_md": "1f2f19fb8f8cbba5c817a68958d2aa99de6421b7e1094376397b2f4aa69c50f6",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-economy",
+      "path": "skills/roblox-economy",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when designing, tuning or auditing Roblox game economy: rewards, prices, sinks, sources, progression pacing, first-time versus repeat rewards, currency flows, telemetry and test scenarios for shortage, repeat and success. Not for DataStore implementation or UI.",
+      "description_chars": 265,
+      "lines": 80,
+      "bytes": 4695,
+      "sha256_skill_md": "414d625373ca5fd0aa50680e01ba10dfd78998ce0c08e71074c2bb10a37bb91f",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "name": "roblox-reference-analysis",
+      "path": "skills/roblox-reference-analysis",
+      "set": "extension",
+      "license": "GPL-3.0-only",
+      "upstream_licenses": [
+        "GPL-3.0-only"
+      ],
+      "mixed": false,
+      "description": "Use when studying Roblox games or references to inform original design: separate observation from inference, extract mechanics and patterns, compare options, and turn findings into original specs, prototypes and measurable checks without copying assets or levels.",
+      "description_chars": 263,
+      "lines": 68,
+      "bytes": 4362,
+      "sha256_skill_md": "d5deb01c061e73468af9d453b2a1cd20082e6f0fbf83cf1e0c68854b999982e8",
+      "references": [],
+      "license_files": [
+        "LICENSE",
+        "NOTICE.md"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "bytes": 433,
+      "sha256": "e35a300cf5c2846a6e4e4ace1da77b7980d2ebc65cf85cf8061ea89d12fb2243"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 65,
+      "sha256": "2c17d9c55ea7af757aa5d9268b50712e17641cafb4899d4c199ee1ca8fcae57b"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 7159,
+      "sha256": "b29f09b213657ac70af2f2a3d3f79f0c30bc1eff4c060518a9722de2cc46bfe2"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 2365,
+      "sha256": "04227f1f697d4bd941fb27944c1888ee4b5f3109236717a313bea99ea78bc9f9"
+    },
+    {
+      "path": "docs/activation-map.md",
+      "bytes": 4931,
+      "sha256": "5ad252c1c40f911bc7c463ff8a8fd51e1976cbda9e794ae3c1254a0ad743e5b3"
+    },
+    {
+      "path": "docs/compatibility.md",
+      "bytes": 5417,
+      "sha256": "7b047ac97875f0963f81bdd56684e318c158f96dfdfef2d5ed8cadbeeecdd62d"
+    },
+    {
+      "path": "docs/license-gate.md",
+      "bytes": 4690,
+      "sha256": "b22c1a576b5eb8c844b7f2e4e1c9fe89711568b9e6907cf30d3e7da7b7c66c8c"
+    },
+    {
+      "path": "docs/publication.md",
+      "bytes": 1421,
+      "sha256": "5148374403b318a54b46c98c74f73dae482c45b1ad3c05a575c0275ada211d14"
+    },
+    {
+      "path": "docs/verification-report.md",
+      "bytes": 8214,
+      "sha256": "45f51136f543f15f5c46dac91e3f8659417a743ef816cabf9dd76656099ef5c1"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "LICENSES/GPL-3.0-ZeroScript-Free.txt",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "LICENSES/MIT-roblox-brain.txt",
+      "bytes": 1069,
+      "sha256": "741bf0a840b7c9ce7da19ad7b51a02d762c3ba82887e2da670204af10d1f9ff3"
+    },
+    {
+      "path": "LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 7870,
+      "sha256": "aa0a28e8ff9513fcc26b69af8ae6d8ecb4f9208a8f51e213cd98ec377d021520"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8531,
+      "sha256": "d8d7b25b2ed8792c3d50a786a089658a05a0fd3d0744e2396101d1cd15b869cc"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 3296,
+      "sha256": "a070ee01c3be0fcb41c4c2120f6c1acdf51ae358e39acdf17a62267d1c593613"
+    },
+    {
+      "path": "skills/roblox-animation/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-animation/NOTICE.md",
+      "bytes": 1745,
+      "sha256": "fbac5af5c6999974ed1530f8ae91f92b5b910688531bee05b42040a193f810d2"
+    },
+    {
+      "path": "skills/roblox-animation/references/animation-lifecycle.md",
+      "bytes": 2033,
+      "sha256": "a88027d036ad85f40f48ff3f6062c92895a65a286f27a942d531bd841ebafa9c"
+    },
+    {
+      "path": "skills/roblox-animation/SKILL.md",
+      "bytes": 6085,
+      "sha256": "fa54f569c6d3fd372f9671920f4d1ab5a4c14a7feb7c51b7a5ba122d7a23da75"
+    },
+    {
+      "path": "skills/roblox-audio/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-audio/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-audio/LICENSES/MIT-roblox-brain.txt",
+      "bytes": 1069,
+      "sha256": "741bf0a840b7c9ce7da19ad7b51a02d762c3ba82887e2da670204af10d1f9ff3"
+    },
+    {
+      "path": "skills/roblox-audio/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-audio/NOTICE.md",
+      "bytes": 2466,
+      "sha256": "bb05a096415b2462bb44b331c98860ad34cad048889e56d3644f378ef699c6d2"
+    },
+    {
+      "path": "skills/roblox-audio/SKILL.md",
+      "bytes": 6884,
+      "sha256": "872143bb3b94159f6b836103936fe232eb938a76c6a77b8aadb0dbb9e56b6973"
+    },
+    {
+      "path": "skills/roblox-cutscenes/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-cutscenes/NOTICE.md",
+      "bytes": 1691,
+      "sha256": "9ca87f23fc79b1d1a9fd800cd42849c88cc4ae069daf9d495ba71c91e67c7368"
+    },
+    {
+      "path": "skills/roblox-cutscenes/SKILL.md",
+      "bytes": 4255,
+      "sha256": "2da7029f90a203013000686059f59b70b48f80e9130878b3ba2e48f85b656cf8"
+    },
+    {
+      "path": "skills/roblox-datastore-trust/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-datastore-trust/NOTICE.md",
+      "bytes": 1703,
+      "sha256": "96a4aade4abcc31041310b157a60a50f4e9c58e62c77d07b50cc502e54022853"
+    },
+    {
+      "path": "skills/roblox-datastore-trust/SKILL.md",
+      "bytes": 8190,
+      "sha256": "19ece1eea8a94fbbf756c1fc9f57402722869efc5acbf65f81f45fcd8402a875"
+    },
+    {
+      "path": "skills/roblox-economy/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-economy/NOTICE.md",
+      "bytes": 1694,
+      "sha256": "b66df6fa449515989004cb69ebb1d442bf6a049a44c4e5d7a2338c424a60c28e"
+    },
+    {
+      "path": "skills/roblox-economy/SKILL.md",
+      "bytes": 4695,
+      "sha256": "414d625373ca5fd0aa50680e01ba10dfd78998ce0c08e71074c2bb10a37bb91f"
+    },
+    {
+      "path": "skills/roblox-game-feel/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-game-feel/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-game-feel/LICENSES/MIT-roblox-brain.txt",
+      "bytes": 1069,
+      "sha256": "741bf0a840b7c9ce7da19ad7b51a02d762c3ba82887e2da670204af10d1f9ff3"
+    },
+    {
+      "path": "skills/roblox-game-feel/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-game-feel/NOTICE.md",
+      "bytes": 2570,
+      "sha256": "d8de192fa8c43991494f0f30835a7707871055dd60b238a32f432cde5f29f76f"
+    },
+    {
+      "path": "skills/roblox-game-feel/SKILL.md",
+      "bytes": 5726,
+      "sha256": "5c0fc125143a2d41f1ba796e84ecdc855494872f9c4ac0417969a88cb73f9480"
+    },
+    {
+      "path": "skills/roblox-luau-architecture/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-luau-architecture/NOTICE.md",
+      "bytes": 1707,
+      "sha256": "d04a5bc06d0233df7ce77754ec581219783243a0f35ef9aaea5c76c96275000d"
+    },
+    {
+      "path": "skills/roblox-luau-architecture/SKILL.md",
+      "bytes": 5078,
+      "sha256": "2e6b0bab9a3e79f552a424f6d070a272094b3a664a828e7502415d0830bcf379"
+    },
+    {
+      "path": "skills/roblox-movement/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-movement/NOTICE.md",
+      "bytes": 1693,
+      "sha256": "cb95a39f1c4e14231c8c7b6998d6804faddc73b0f840215244864c35c3f0c29a"
+    },
+    {
+      "path": "skills/roblox-movement/SKILL.md",
+      "bytes": 4613,
+      "sha256": "1f2f19fb8f8cbba5c817a68958d2aa99de6421b7e1094376397b2f4aa69c50f6"
+    },
+    {
+      "path": "skills/roblox-npc-ai/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-npc-ai/NOTICE.md",
+      "bytes": 1686,
+      "sha256": "b5c38e60b4b0815e7c900a30805ba5570ca5df66b3a27fc88a6776087caf575e"
+    },
+    {
+      "path": "skills/roblox-npc-ai/SKILL.md",
+      "bytes": 4611,
+      "sha256": "8852a55b83d36bddc857e34b4cd9390b9469ac722f77048177744b60d6ea34e2"
+    },
+    {
+      "path": "skills/roblox-performance/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-performance/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-performance/LICENSES/MIT-roblox-brain.txt",
+      "bytes": 1069,
+      "sha256": "741bf0a840b7c9ce7da19ad7b51a02d762c3ba82887e2da670204af10d1f9ff3"
+    },
+    {
+      "path": "skills/roblox-performance/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-performance/NOTICE.md",
+      "bytes": 2506,
+      "sha256": "542ebad108e28cca84e272c92a25e6f2ccee699fe294e639cddf6921e7865dde"
+    },
+    {
+      "path": "skills/roblox-performance/SKILL.md",
+      "bytes": 4866,
+      "sha256": "542902c8c08d75df96fc1c6f7071731f3ccf55a26c840cb0415741a64fb83ab9"
+    },
+    {
+      "path": "skills/roblox-reference-analysis/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-reference-analysis/NOTICE.md",
+      "bytes": 1700,
+      "sha256": "d9363851679e7b09175df9e35375922897dc0027c33dc5d2c59b8f49f4d5ffc7"
+    },
+    {
+      "path": "skills/roblox-reference-analysis/SKILL.md",
+      "bytes": 4362,
+      "sha256": "d5deb01c061e73468af9d453b2a1cd20082e6f0fbf83cf1e0c68854b999982e8"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/NOTICE.md",
+      "bytes": 1902,
+      "sha256": "b246b906744b66fafe1167f88d41a1aa8822111ed7241e84f4b2561a9d4615ec"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/references/place-and-source.md",
+      "bytes": 2727,
+      "sha256": "260eafd7c151a90bc5813c58285bdc404f117cb31f617084ed0c5e03894f9b9d"
+    },
+    {
+      "path": "skills/roblox-studio-workflow/SKILL.md",
+      "bytes": 4985,
+      "sha256": "a085e063fdf3fad5843792957945e4f18a6e4d5e4bb49b285c3b13f0bf784856"
+    },
+    {
+      "path": "skills/roblox-ui-input/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-ui-input/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-ui-input/LICENSES/MIT-roblox-brain.txt",
+      "bytes": 1069,
+      "sha256": "741bf0a840b7c9ce7da19ad7b51a02d762c3ba82887e2da670204af10d1f9ff3"
+    },
+    {
+      "path": "skills/roblox-ui-input/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-ui-input/NOTICE.md",
+      "bytes": 2708,
+      "sha256": "eba1fabfc92a8d429524038a1847b77af310c0a04991a8b5a0b0444653faed26"
+    },
+    {
+      "path": "skills/roblox-ui-input/SKILL.md",
+      "bytes": 6161,
+      "sha256": "989c00169433b3684a574efb964edfc871aec3b062106511b3bb960224d86158"
+    },
+    {
+      "path": "skills/roblox-verification/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-verification/LICENSES/Apache-2.0-awesome-gamedev-agent-skills.txt",
+      "bytes": 11395,
+      "sha256": "6f82dcfeb95a1c0a0452180a3b16f21bf82111780018fed59d95a052b5b75f6c"
+    },
+    {
+      "path": "skills/roblox-verification/LICENSES/NOTICE-awesome-gamedev-agent-skills.txt",
+      "bytes": 883,
+      "sha256": "2dcb65b1c5be24e5ba11e937f3996100f4e980d8cf8ac5b30ba1d70dae6c40f8"
+    },
+    {
+      "path": "skills/roblox-verification/NOTICE.md",
+      "bytes": 1875,
+      "sha256": "2486c1d1422e07aca0306c8e586f5ac0b4df39dae5445cf89e30b8c8067bdb48"
+    },
+    {
+      "path": "skills/roblox-verification/references/evidence-and-reporting.md",
+      "bytes": 6148,
+      "sha256": "67d050b001b4782f3bf76c641a22bc252e619ea28ba81d9a75b4ce1af3205bcc"
+    },
+    {
+      "path": "skills/roblox-verification/SKILL.md",
+      "bytes": 5383,
+      "sha256": "d60cc84f585948302f007a3aba1757ba9fb1493e6853bdafa1d82eb7d73af0cc"
+    },
+    {
+      "path": "skills/roblox-vfx/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-vfx/NOTICE.md",
+      "bytes": 1723,
+      "sha256": "45891f42c0047e027d99818791dd94b0df8e9d3db8ec4dff7b62629ee2c41942"
+    },
+    {
+      "path": "skills/roblox-vfx/SKILL.md",
+      "bytes": 4743,
+      "sha256": "3b3bcd6126dbde85a45dc1d10bbb5122fd5983de66f2478dffd2d49c4ef05d3c"
+    },
+    {
+      "path": "skills/roblox-world-design/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+    },
+    {
+      "path": "skills/roblox-world-design/NOTICE.md",
+      "bytes": 1731,
+      "sha256": "fb3583c97f99987ab7a512104ae0d16aa64e222fd33d159ff934e8940d81dc37"
+    },
+    {
+      "path": "skills/roblox-world-design/references/blockout-review.md",
+      "bytes": 1359,
+      "sha256": "f3ebc5e0ce48173c82a9cf674cebc85c246a9331c642207a7c0e02fb53735239"
+    },
+    {
+      "path": "skills/roblox-world-design/SKILL.md",
+      "bytes": 4689,
+      "sha256": "e4f93d006bdaa9dd3e05c8d3ce10e8370e7815159c250e4fecc096104b839a16"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 5694,
+      "sha256": "e306194752e793753932bd2f6f8b542b906079d74883b77502db9b841b6c6d74"
+    },
+    {
+      "path": "tools/activation-scenarios.json",
+      "bytes": 8868,
+      "sha256": "d5feb79c91365dc0a8ac55e58bccb3285a98c02ef8ac10f6cf21193cb595a2a6"
+    },
+    {
+      "path": "tools/build_manifest.py",
+      "bytes": 4679,
+      "sha256": "dd479f55c7504566ed14e1c314080abfc476a75acd19cca3461387c81dbfc13a"
+    },
+    {
+      "path": "tools/test_validator.py",
+      "bytes": 13636,
+      "sha256": "b807cf5dcaac0c81d61931a33db63de5b1849334ca23671806c10787b0368b94"
+    },
+    {
+      "path": "tools/validate_rc.py",
+      "bytes": 29674,
+      "sha256": "8d43be7842b629253801fe0f8aff518ca46310ba3366432184187f1f915f8d79"
+    }
+  ],
+  "excluded": [
+    "private internal-project skills and text",
+    "internal source code, data schemas, private documentation",
+    "personal paths, session logs, experimental patches",
+    "release archives and model benchmark results"
+  ]
+}
